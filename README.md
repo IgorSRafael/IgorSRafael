@@ -37,7 +37,7 @@
 
 ---
 
-### 📒 Estou estaudando...
+### 📒 Estou estaudando
 
 <p align="left">
   <img src="img/typescript.png" width="40" title="C++" alt="C++"/>
@@ -46,3 +46,10 @@
   &nbsp;
   <img src="img/go.png" width="40" title="Java" alt="Java"/>
 </p>
+
+---
+
+### 🚀 Projetos em destaque
+
+- [Lambda-Room](https://github.com/NovaDrake76/Lambda-Room.git)
+  - Projeto desenvolvido em colaboração.
