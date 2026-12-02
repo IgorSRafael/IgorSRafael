@@ -1,10 +1,12 @@
  <h1 align="center">
-  <img src="img/programador.png" width="35" align="center"/>
+  <img src="img/programador.png" width="35" 
+    style="vertical-align: middle;"/>
   Igor da Silva Rafael
 </h1>
 
 <h3 align="center">
-  <img src="img/control_icon.png" width="22" align="center"/>
+  <img src="img/control_icon.png" width="35"
+    style="vertical-align: middle;"/>
   Game Developer
 </h3>
 
@@ -37,7 +39,7 @@
 
 ---
 
-### 📒 Estou estaudando
+### 🔎 Estou estaudando
 
 <p align="left">
   <img src="img/typescript.png" width="40" title="C++" alt="C++"/>
