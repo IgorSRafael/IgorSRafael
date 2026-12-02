@@ -4,11 +4,11 @@
   Igor da Silva Rafael
 </h1>
 
-<h3 align="center">
+<h2 align="center">
   <img src="img/control_icon.png" width="35"
     style="vertical-align: middle;"/>
   Game Developer
-</h3>
+</h2>
 
 <p align="center">
   Estudante de Ciência da Computação na UFRN, com experiência em
