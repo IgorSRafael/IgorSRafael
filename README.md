@@ -6,7 +6,7 @@
 
 <h2 align="center">
   <img src="img/control_icon.png" width="20"
-    style="vertical-align: -3px;"/>
+    style="vertical-align: -6px;"/>
   Game Developer
 </h2>
 
