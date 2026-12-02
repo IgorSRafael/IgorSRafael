@@ -5,8 +5,8 @@
 </h1>
 
 <h2 align="center">
-  <img src="img/control_icon.png" width="35"
-    style="vertical-align: middle;"/>
+  <img src="img/control_icon.png" width="20"
+    style="vertical-align: -3px;"/>
   Game Developer
 </h2>
 
